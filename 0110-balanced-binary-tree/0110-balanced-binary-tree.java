@@ -18,7 +18,7 @@ class Solution {
         return checkBT(root)!=-1;
     }
     public int checkBT(TreeNode node){
-        if(node==null){
+        if(node == null){
             return 0;
         }
         int lH = checkBT(node.left);
