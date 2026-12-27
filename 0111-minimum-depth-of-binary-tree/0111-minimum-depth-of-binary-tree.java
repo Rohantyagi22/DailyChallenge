@@ -23,7 +23,7 @@ class Solution {
             int size = q.size();
             for(int i=0;i<size;i++){
                 TreeNode node = q.poll();
-                if(node.left==null && node.right==null){
+                if(node.left==null && node.right == null){
                     return depth;
                 }
                 if(node.left!=null){
